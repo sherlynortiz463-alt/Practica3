@@ -7,7 +7,7 @@ DEBUG = os.environ.get('DJANGO_DEBUG', 'True').lower() in ('true', '1', 't')
 
 SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY', 'django-insecure-dev-key-strictly-for-local-use-only!!!')
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '[::1]']
+ALLOWED_HOSTS = ['*'] ['127.0.0.1', 'localhost', '[::1]']
 
 INSTALLED_APPS = [
     'django.contrib.admin',
