@@ -9,7 +9,7 @@ ALLOWED_HOSTS = ['*']
 
 SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY', 'django-insecure-dev-key-strictly-for-local-use-only!!!')
 
-ALLOWED_HOSTS = ['*'] ['127.0.0.1', 'localhost', '[::1]']
+ALLOWED_HOSTS = ['*']
 
 INSTALLED_APPS = [
     'django.contrib.admin',
